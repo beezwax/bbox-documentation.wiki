@@ -28,13 +28,13 @@ Some common uses are:
 * transforming images with SIPS or ImageMagick
 * customized SMTP email
 
+***
 
-### FileMaker Function List
-
-See the [function documentation](https://www.beezwax.net/bbox-functions) page for detailed usage information.
+## [FileMaker Function List](https://www.beezwax.net/bbox-functions)
 
 Many functions are also available as script steps. However, the function based versions often have fewer restrictions on parameters.
 
+***
 
 ## [Installation & Requirements](https://www.beezwax.net/bbox-wiki-installation)
 
