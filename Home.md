@@ -122,11 +122,11 @@ Finally, many POSIX commands expect UTF-8 encoded text. If you are using text th
 
 ### Python & JavaScript Functions
 
-When using the "Core" based JavaScript function, and Python functions without the "Run" suffix, bBox adds in a custom fm class to its environment. This class implement callbacks to FileMaker, allowing your Python or JavaScript script to easily query FileMaker, update tables, or run scripts. For Python, you will need to add the following to your script:
+When using the JavaScript functions, and Python functions without the "Run" suffix, bBox can add in a custom `fm` class to the environment. This class implement callbacks to FileMaker, allowing your Python or JavaScript script to easily query FileMaker, update tables, or run scripts. For Python, you will need to add the following to your script:
 
-import fm
+`import fm`
 
-Except for the executesql function, the parameters are identical for Python & JavaScript. In a future bBox version the JavaScript executesql parameters will be identical.
+Except for the `fm.executesql` function, the parameters are identical for Python & JavaScript. In a future bBox version the JavaScript executesql parameters will be identical.
 
 The functions are:
 
@@ -146,7 +146,7 @@ The functions are:
   * scriptname: FileMaker script name to run
   * parameter: passed to FileMaker script
 
-The `fm.evaluate` function may seem to be mainly about pulling data out of FileMaker into Python, but you can also push data out by setting FileMaker variables within the evaluate statement. `fm.executesql` can naturally work in both directions using a SELECT statement to pull data in, or an UPDATE or INSERT to push data out to FileMaker. Rows and columns are returned as a non-mutable Python list (tuple), so there is no need to specify characters to delimit these like you would with FileMaker’s ExecuteSQL function.
+The `fm.evaluate` function may seem to be mainly about pulling data out of FileMaker into Python, but you can also push data out by setting FileMaker variables with the evaluate statement. `fm.executesql` can naturally work in both directions using a SELECT statement to pull data in, or an UPDATE or INSERT to push data out to FileMaker. Rows and columns are returned as a non-mutable Python list (tuple), so there is no need to specify characters to delimit these like you would with FileMaker’s ExecuteSQL function.
 
 ### /tmp files
 
@@ -181,7 +181,6 @@ Below is a list of some exceptions to be aware of:
 `bBox_XPath`: session safe
 
  
-
 ### Function Documentation by Version
 
 [Documentation (version 0.97+)](https://www.beezwax.net/bbox-functions)
