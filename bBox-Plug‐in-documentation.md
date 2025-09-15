@@ -1,4 +1,4 @@
-## bBox Plug-in documentation
+## Introduction
 
 The bBox FileMaker plug-in is a toolbox of functions freely available to all developers. Use it with your macOS or Linux (Ubuntu) based FileMaker solutions to call programs, scripts, code libraries, and OS functions that are not available within FileMaker:
 
@@ -38,7 +38,7 @@ Many functions are also available as script steps. However, the function based v
 
 ### Installation & Requirements
 
-The bBox plug-in requires a recent version of macOS or Ubuntu 22. Basic plug-in compatibility checked back to FileMaker 20.0, but older versions of FileMaker may still work.
+The bBox plug-in requires a recent version of macOS or Ubuntu 20, 22, or 24. Basic plug-in compatibility checked back to FileMaker 21.0, but older versions of FileMaker may still work.
 
 The bBox Plug-in Demo file requires at least FileMaker Pro or Server 20.0. 
 
@@ -51,7 +51,7 @@ Nearly all functions may return some sort of error result. For a few functions, 
 
 Although avoided, it’s possible a function might return “?” as its result, as this is the default for FileMaker when the function has a serious error, or the plug-in is missing.
 
-Functions return their errors with the `bBox_LastError` function. It accepts a session ID, which is either a value returned from a previous function call (eg, to `bBox_SQLiteOpen`), or a fixed value (e.g., -3 for Python).
+Most functions return their errors with the `bBox_LastError` function. It accepts a session ID, which is either a value returned from a previous function call (e.g., the value returned by `bBox_SQLiteOpen`), or a fixed value (e.g., `-1` or `POSIX` for shell or POSIX functions).
 
  
 ### bBox Modes
