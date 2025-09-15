@@ -132,19 +132,19 @@ The functions are:
 
 * bBox_Bash function & script step
 * fm.evaluate (expression)
- * expression: text containing a valid FileMaker calculation
- * result: a Python value based on result of expression
+  * expression: text containing a valid FileMaker calculation
+  * result: a Python value based on result of expression
 * fm.executesql (expression) [JAVASCRIPT]
- * expression: a FileMaker SQL expression
- * result: a string result from the SQL query (or ?)
+  * expression: a FileMaker SQL expression
+  * result: a string result from the SQL query (or ?)
 * fm.executesql (expression {, values} ) [PYTHON]
- * expression: a FileMaker SQL expression
- * values: one or more SQL parameters to be used in the SQL expression
- * result: a string result from the SQL query (or ?)
+  * expression: a FileMaker SQL expression
+  * values: one or more SQL parameters to be used in the SQL expression
+  * result: a string result from the SQL query (or ?)
 * fm.run (filename, scriptname {, parameter} )
- * filename: FileMaker file name
- * scriptname: FileMaker script name to run
- * parameter: passed to FileMaker script
+  * filename: FileMaker file name
+  * scriptname: FileMaker script name to run
+  * parameter: passed to FileMaker script
 
 The `fm.evaluate` function may seem to be mainly about pulling data out of FileMaker into Python, but you can also push data out by setting FileMaker variables within the evaluate statement. `fm.executesql` can naturally work in both directions using a SELECT statement to pull data in, or an UPDATE or INSERT to push data out to FileMaker. Rows and columns are returned as a non-mutable Python list (tuple), so there is no need to specify characters to delimit these like you would with FileMaker’s ExecuteSQL function.
 
@@ -152,13 +152,13 @@ The `fm.evaluate` function may seem to be mainly about pulling data out of FileM
 
 On busy systems processing lots of data using certain functions, space consumption in the /tmp directory may get fairly large. To clear these out more quickly, run the following command on a regular basis to purge any that are at least 3 hours old:
 
-find /tmp -type f -mmin +180 -name 'bBox_posix_*' -delete # Ubuntu version
+`find /tmp -type f -mmin +180 -name 'bBox_posix_*' -delete # Ubuntu version`
 
-find /private/tmp -type f -mmin +180 -name 'bBox_posix_*' -delete # macOS version
+`find /private/tmp -type f -mmin +180 -name 'bBox_posix_*' -delete # macOS version`
 
 You do not want to delete any temp files that are in use however, so be careful if reducing the time to less than 3 hours.
 
-Session and Re-entrancy/Thread-safe
+### Session and Re-entrancy/Thread-safe
 
 Some functionality requires a persistent state or context, which may require limitiations on how they are called. We will use the term “thread safe” if multiple PSOS or server script schedules can use the same function/script step AND multiple unrelated calls can occur in that session. The bBox_Bash function is an example of this, since each call is atomic and has no side effects. Of course, if you make two seperate calls to a shell script that writes its results to a file at the same path, your script will of created its own conflicts.
 
@@ -168,17 +168,17 @@ Finally, the bBox_Python* functions only support a single instance of the Python
 
 Below is a list of some exceptions to be aware of:
 
-bBox_LastError: result is session safe for most cases; for DuckDB it is also thread safe
+`bBox_LastError`: result is session safe for most cases; for DuckDB it is also thread safe
 
-bBox_JavaScript: session and thread safe, but bBox_LastError(-5) is only session safe
+`bBox_JavaScript`: session and thread safe, but bBox_LastError(-5) is only session safe
 
-bBox_Python*: these functions are not thread or session safe
+`bBox_Python*`: these functions are not thread or session safe
 
-bBox_Python3Run: thread safe
+`bBox_Python3Run`: thread safe
 
-bBox_DuckDB*: DuckDB functions are session and thread-safe
+`bBox_DuckDB*`: DuckDB functions are session and thread-safe
 
-bBox_XPath: session safe
+`bBox_XPath`: session safe
 
  
 
@@ -193,15 +193,14 @@ bBox_XPath: session safe
 
 The bBox Plug-in Demo file has 200 examples of the various functions, and is included with the bBox disk image.
 
- 
 
-Product Information
+### Product Information
 
 [Installation](https://www.beezwax.net/bbox-wiki-installation)
 [https://www.beezwax.net/products/bbox](http://www.beezwax.net/products/bbox)
 [https://www.beezwax.net/download/bbox](http://www.beezwax.net/download/bbox)
 
-Related Blog Posts
+### Related Blog Posts
 
 [bBox FileMaker plug-in: Easily add AppleScript, Shell, Grep, and more to your FileMaker projects](https://blog.beezwax.net/bbox-filemaker-plug-in-easily-add-applescript-shell-grep-and-more-to-your-filemaker-projects)
 [Using Cocoa’s PDFDocument class from FileMaker](https://blog.beezwax.net/using-cocoas-pdfdocument-class-from-filemaker/)
