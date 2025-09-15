@@ -51,7 +51,7 @@ Nearly all functions may return some sort of error result. For a few functions, 
 
 Although avoided, it’s possible a function might return “?” as its result, as this is the default for FileMaker when the function has a serious error, or the plug-in is missing.
 
-Functions return their errors with the bBox_LastError function. It accepts a session ID, which is either a value returned from a previous function call (eg, to bBox_SQLiteOpen), or a fixed value (e.g., -3 for Python).
+Functions return their errors with the `bBox_LastError` function. It accepts a session ID, which is either a value returned from a previous function call (eg, to `bBox_SQLiteOpen`), or a fixed value (e.g., -3 for Python).
 
  
 ### bBox Modes
@@ -80,24 +80,27 @@ In most cases, any function or script parameters will use their text equivalent,
 
 For functions or script steps expecting a path, these will always be in POSIX format. Paths from FileMaker functions like Get (DocumentsFolder) will need to be converted into its POSIX equivalent using the ConvertFromFileMakerPath function before passing in to the bBox function or script step.
 
-If you need to pass a file in a container or text file as a result, the bBox_FileWrite or bBox_FileRead functions may be helpful.
-
+If you need to pass a file in a container or text file as a result, the `bBox_FileWrite` or bBox_FileRead` functions may be helpful.
+`
 Alternately, starting with version 0.97, a number of functions have shortcuts that allow you to use container references as parameters. These are:
 
-bBox_Bash function & script step
-bBox_Curl function
-bBox_GraphicsMagick function
-bBox_Grep function & script step
-bBox_JavaScriptNode
-bBox_JQ function
-bBox Python3 Run script step
-bBox_Ruby function
-bBox_Sips function
-bBox_Zsh function & script step
-When a container reference is passed in, the container’s file will be written out to the system's /tmp directory using a name in the form of bBox_posix_XXXXXXXXX.bin, where XXXXXXXXX is replaced with randomized characters and will never conflict with an existing file. The file path is then used as a replacement for the parameter. In the example below, the file in the container field reference will be written out to the file system, and Bash will receive the path as its parameter instead. The stat command will then be executed by Bash, and stat’s output will be returned:
-bBox_Bash(0; "stat $1"; "-s"; RESOURCE::file)A few things to note here. First, all files written out this way will have a .bin extension, regardless of their file type or original name. If a .zip file, and the unzip mode is set, a directory will be created instead. Finally, these files are typically purged by the OS after three days, or the next reboot. If working with larger files you may want to purge them periodically before then, possibly by running a command like:
+* bBox_Bash function & script step
+* bBox_Curl function
+* bBox_GraphicsMagick function
+* bBox_Grep function & script step
+* bBox_JavaScriptNode
+* bBox_JQ function
+* bBox Python3 Run script step
+* bBox_Ruby function
+* bBox_Sips function
+* bBox_Zsh function & script step
 
-bBox_Bash(0; "rm /tmp/bBox_posix_*")
+When a container reference is passed in, the container’s file will be written out to the system's /tmp directory using a name in the form of bBox_posix_XXXXXXXXX.bin, where XXXXXXXXX is replaced with randomized characters and will never conflict with an existing file. The file path is then used as a replacement for the parameter. In the example below, the file in the container field reference will be written out to the file system, and Bash will receive the path as its parameter instead. The stat command will then be executed by Bash, and stat’s output will be returned:
+  `bBox_Bash(0; "stat $1"; "-s"; RESOURCE::file)`
+
+A few things to note here. First, all files written out this way will have a .bin extension, regardless of their file type or original name. If a .zip file, and the unzip mode is set, a directory will be created instead. Finally, these files are typically purged by the OS after three days, or the next reboot. If working with larger files you may want to purge them periodically before then, possibly by running a command like:
+
+`bBox_Bash(0; "rm /tmp/bBox_posix_*")`
 
 If server-side, only run this when there aren’t any other scripts running and using the files there.
 
@@ -127,24 +130,23 @@ Except for the executesql function, the parameters are identical for Python & Ja
 
 The functions are:
 
-bBox_Bash function & script step
-fm.evaluate (expression)
-expression: text containing a valid FileMaker calculation
-result: a Python value based on result of expression
-fm.executesql (expression) [JAVASCRIPT]
-expression: a FileMaker SQL expression
-result: a string result from the SQL query (or ?)
-fm.executesql (expression {, values} ) [PYTHON]
-expression: a FileMaker SQL expression
-values: one or more SQL parameters to be used in the SQL expression
-result: a string result from the SQL query (or ?)
-fm.run (filename, scriptname {, parameter} )
-filename: FileMaker file name
-scriptname: FileMaker script name to run
-parameter: passed to FileMaker script
-The evaluate function may seem to be mainly about pulling data out of FileMaker into Python, but you can also push data out by setting FileMaker variables within the evaluate statement.
-executesql
-can naturally work in both directions using a SELECT statement to pull data in, or an UPDATE or INSERT to push data out to FileMaker. Rows and columns are returned as a non-mutable Python list (tuple), so there is no need to specify characters to delimit these like you would with FileMaker’s ExecuteSQL function.
+* bBox_Bash function & script step
+* fm.evaluate (expression)
+ * expression: text containing a valid FileMaker calculation
+ * result: a Python value based on result of expression
+* fm.executesql (expression) [JAVASCRIPT]
+ * expression: a FileMaker SQL expression
+ * result: a string result from the SQL query (or ?)
+* fm.executesql (expression {, values} ) [PYTHON]
+ * expression: a FileMaker SQL expression
+ * values: one or more SQL parameters to be used in the SQL expression
+ * result: a string result from the SQL query (or ?)
+* fm.run (filename, scriptname {, parameter} )
+ * filename: FileMaker file name
+ * scriptname: FileMaker script name to run
+ * parameter: passed to FileMaker script
+
+The `fm.evaluate` function may seem to be mainly about pulling data out of FileMaker into Python, but you can also push data out by setting FileMaker variables within the evaluate statement. `fm.executesql` can naturally work in both directions using a SELECT statement to pull data in, or an UPDATE or INSERT to push data out to FileMaker. Rows and columns are returned as a non-mutable Python list (tuple), so there is no need to specify characters to delimit these like you would with FileMaker’s ExecuteSQL function.
 
 ### /tmp files
 
