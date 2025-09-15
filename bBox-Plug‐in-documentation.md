@@ -36,7 +36,7 @@ See the [function documentation](https://www.beezwax.net/bbox-functions) page fo
 Many functions are also available as script steps. However, the function based versions often have fewer restrictions on parameters.
 
 
-### Installation & Requirements
+## [Installation & Requirements](https://www.beezwax.net/bbox-wiki-installation)
 
 The bBox plug-in requires a recent version of macOS or Ubuntu 20, 22, or 24. Basic plug-in compatibility checked back to FileMaker 21.0, but older versions of FileMaker may still work.
 
