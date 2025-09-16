@@ -15,7 +15,7 @@ The table below lists the parameter that should be used with bBox_LastError (if 
 | bBox_Applescript       |  -2 | "applescript"  |                                                   |
 | bBox_Bash              |  -1 | "posix".       |                                                   |
 | bBox_Curl              |  -7 | "curl"         |                                                   |
-| bBox_DuckDB*           |  >0 | N/A            | use reference # returned by bBox_DuckDBOpen       |
+| bBox_DuckDB*           |  >0 | N/A            | use reference # returned by `bBox_DuckDBOpen`     |
 | bBox_ExecuteSQL        |  -2 | "SQL"          |                                                   |
 | bBob_Javascript        |  -5 | "js"           |                                                   |
 | bBox_EvaluateList      | N/A | N/A            | will return "?" as result                         |
