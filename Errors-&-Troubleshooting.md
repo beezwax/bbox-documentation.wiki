@@ -8,6 +8,17 @@ Most functions return their errors with the `bBox_LastError` function. It accept
 
 For shell related functions (`bBox_Shell`, `bBox_Bash`, `bBox_Zsh`) the mode flags used may affect error handling. For instance, a mode flag of `32` will mean that output sent to stderr, which is normally ignored, will be included in the output of the bBox function. This can be a problem with production code, but can be useful when debugging.
 
+
+## Trouble-shooting Loading Issues
+
+The most likely cause of problems with FileMaker Pro or FileMaker Server not loading the bBox plug-in are missing dependencies.
+
+The following commands can tell us if any direct dependencies are missing:
+
+**macOS**:  `otool -L '/Library/FileMaker Server/Database Server/Extensions/bBox.fmplugin'`
+
+**Linux**:  `ldd '/opt/FileMaker/FileMaker Server/Database Server/Extensions/bBox.fmx`
+
 ## Related
 
 * [bBox_LastError](https://www.beezwax.net/bbox-lasterror)
