@@ -8,6 +8,22 @@ Most functions return their errors with the `bBox_LastError` function. It accept
 
 For shell related functions (`bBox_Shell`, `bBox_Bash`, `bBox_Zsh`) the mode flags used may affect error handling. For instance, a mode flag of `32` will mean that output sent to stderr, which is normally ignored, will be included in the output of the bBox function. This can be a problem with production code, but can be useful when debugging.
 
+The table below lists the parameter that should be used with bBox_LastError (if applicable):
+
+| function               |  #  | text           | note                                        |
+|------------------------|-----|----------------|---------------------------------------------|
+| bBox_Applescript       |  -2 | "applescript"  |                                             |
+| bBox_Bash              |  -1 | "posix".       |                                             |
+| bBox_Curl              |  -7 | "curl"         |                                             |
+| bBox_DuckDB*           |  >0 | N/A            | use reference # returned by bBox_DuckDBOpen |
+| bBox_ExecuteSQL        |  -2 | "SQL"          |                                             |
+| bBob_Javascript        |  -5 | "js"           |                                             |
+| bBox_EvaluateList      | N/A | N/A            | will return "?" as result                   |
+| bBox_MacCalendar*      |  -9 | "maccal"       |                                             |
+| bBox_File*             |  -1 | "posix"        |                                             |
+| bBox_GetCharacterStyle |  -8 | "util"         |                                             |
+
+
 
 ## Trouble-shooting
 
