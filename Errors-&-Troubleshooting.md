@@ -10,20 +10,35 @@ For shell related functions (`bBox_Shell`, `bBox_Bash`, `bBox_Zsh`) the mode fla
 
 The table below lists the parameter that should be used with bBox_LastError (if applicable):
 
-| function               |  #  | text           | note                                        |
-|------------------------|-----|----------------|---------------------------------------------|
-| bBox_Applescript       |  -2 | "applescript"  |                                             |
-| bBox_Bash              |  -1 | "posix".       |                                             |
-| bBox_Curl              |  -7 | "curl"         |                                             |
-| bBox_DuckDB*           |  >0 | N/A            | use reference # returned by bBox_DuckDBOpen |
-| bBox_ExecuteSQL        |  -2 | "SQL"          |                                             |
-| bBob_Javascript        |  -5 | "js"           |                                             |
-| bBox_EvaluateList      | N/A | N/A            | will return "?" as result                   |
-| bBox_MacCalendar*      |  -9 | "maccal"       |                                             |
+| function               |  #  | text           | note                                              |
+|------------------------|-----|----------------|---------------------------------------------------|
+| bBox_Applescript       |  -2 | "applescript"  |                                                   |
+| bBox_Bash              |  -1 | "posix".       |                                                   |
+| bBox_Curl              |  -7 | "curl"         |                                                   |
+| bBox_DuckDB*           |  >0 | N/A            | use reference # returned by bBox_DuckDBOpen       |
+| bBox_ExecuteSQL        |  -2 | "SQL"          |                                                   |
+| bBob_Javascript        |  -5 | "js"           |                                                   |
+| bBox_EvaluateList      | N/A | N/A            | will return "?" as result                         |
 | bBox_File*             |  -1 | "posix"        |                                             |
-| bBox_GetCharacterStyle |  -8 | "util"         |                                             |
-
-
+| bBox_GetCharacterStyle |  -8 | "util"         |                                                   |
+| bBox_GraphicsMagick    |  -1 | "posix"        |                                             |
+| bBox_Grep              |  -1 | "posix"        |                                                   |
+| bBob_JavascriptNode    |  -5 | "js"           |                                                   |
+| bBox_JQ                |  -1 | "posix".       |                                                   |
+| bBox_MacCalendar*      |  -9 | "maccal"       |                                                   |
+| bBox_MacNotification   | N/A | N/A            | will return "?" as result                         |
+| bBox_Pasteboard*       |  -8 | "util"         |                                                   |
+| bBox_PerformKeystrokes | N/A | N/A            |                                                   |
+| bBox_PythonCompile     |  -3 | N/A            | use ref # from `bBox_PythonCompile`               |
+| bBox_PythonExecute     |     |                | (future versions will use a value >0)             |
+| bBox_PythonEval        |  -3 |                |                                                   |
+| bBox_Python3Run        |  -3 | N/A            |                                                   |
+| bBox_Ruby              |  -5 | "posix"        |                                                   |
+| bBox_ReferenceInfo     | N/A | N/A            |                                                   |
+| bBox_SessionInfo       |  -8 | "util"         |                                                   |
+| bBox_Shell             |  -1 | "posix"        |                                                   |
+| bBox_WebView*          | N/A | N/A            | "?" on error                                      |
+| bBox_XPath             |  -4 | "xpath"        |                                                   |
 
 ## Trouble-shooting
 
