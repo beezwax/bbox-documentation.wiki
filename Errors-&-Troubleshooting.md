@@ -4,9 +4,9 @@ Nearly all functions may return some sort of error result. For a few functions, 
 
 Although avoided, it’s possible a function might return “?” as its result, as this is the default for FileMaker when the function has a serious error, or the plug-in is missing.
 
-Most functions return their errors with the `bBox_LastError` function. It accepts a session ID, which is either a value returned from a previous function call (e.g., the value returned by `bBox_SQLiteOpen`), or a fixed value (e.g., `-1` or `POSIX` for shell or POSIX functions).
+Most functions return their errors with the `bBox_LastError` function. It accepts a reference number, which is either a value returned from a previous function call (e.g., the value returned by `bBox_SQLiteOpen`), or a fixed value (e.g., `-1` or `"POSIX"` for shell or POSIX functions).
 
-For shell related functions (`bBox_Shell`, `bBox_Bash`, `bBox_Zsh`) the mode flags used may affect error handling. For instance, a mode flag of `32` will mean that output sent to stderr, which is normally ignored, will be included in the output of the bBox function. This can be a problem with production code, but can be useful when debugging.
+For shell related functions (`bBox_Shell`, `bBox_Bash`, `bBox_Zsh`) the mode flags used may affect error output. For instance, a mode flag of `32` will mean that output sent to stderr, which is normally ignored, will be included in the output of the bBox function. This can be a problem with production code, but will be useful when debugging.
 
 The table below lists the parameter that should be used with bBox_LastError (if applicable):
 
