@@ -37,6 +37,9 @@ The table below lists the parameter that should be used with bBox_LastError (if 
 | bBox_ReferenceInfo     | N/A | N/A            |                                                   |
 | bBox_SessionInfo       |  -8 | "util"         |                                                   |
 | bBox_Shell             |  -1 | "posix"        |                                                   |
+| bBox_Sysctl            |  -1 | "posix"        |                                                   |
+| bBox_ThreadInfo        | N/A | N/A            |                                                   |
+| bBox_URLHandler        | N/A | N/A            | "?" on error                                      |
 | bBox_WebView*          | N/A | N/A            | "?" on error                                      |
 | bBox_XPath             |  -4 | "xpath"        |                                                   |
 
