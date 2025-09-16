@@ -41,6 +41,8 @@ On macOS, most Python functions (but not bBox_Python3Run) are hard linked to the
 
 ## Plug-in Installation (Server)
 
+**Below is mostly relevant to macOS, see sections below for installation for the version of Ubuntu you are using.**
+
 bBox is fully server-side compliant, although running server-side does put limitations on some functions (esp. AppleScript) that typically work with a logged in user. For details on installing a server-side plug-in:
 
 https://help.claris.com/en/server-help/content/plugins-manage.html
@@ -55,9 +57,74 @@ You should first check for a previous install so that you aren’t needlessly re
 
 Also, when using this script step server-side, the last installed version is the version used by all scripts run on that system, so you may need to be more careful about version dependency issues on systems utilizing server-side scripts.
 
-With FMS for Linux, the Install Plug-In script step may not work as expected. Instead, copy the .fmx version of the plug-in to:
+## Plug-in Installation (Ubuntu)
 
-`/opt/FileMaker/FileMaker Server/Database Server/Extensions/`
+The following functions and/or script steps have special requirements on Linux.
+
+* bBox_GraphicsMagick
+* bBox_JavaScript
+* bBox JavaScript (script step)
+* bBox_JQ
+* bBox_Python
+* bBox_Python3Run
+* bBox Python3 Run (script step)
+* bBox_Ruby
+* bBox_Zsh
+
+**The following Python & JavaScriptCore dependencies MUST be installed or the plug-in will not load.** Later sections will cover optional dependencies.
+
+=== UBUNTU 20 INSTALLATION ===
+
+**Copy the bBox.fmx file to the Script Engine plug-in folder at:**
+
+   `/opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/`
+
+**Best to make sure FMS has sufficient access:**
+
+   `sudo chown fmserver:fmsadmin /opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/bBox.fmx`
+
+**Python 3.11 is not normally available for Ubuntu 20, so we must add an additional repo. Also install JavaScriptCore and libobj dependency.**
+
+   `sudo apt-get -y install software-properties-common -y`
+   `sudo add-apt-repository ppa:deadsnakes/ppa`
+   `sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.0-18 libobjc4`
+
+
+### UBUNTU 22 INSTALLATION (intel & ARM) ===
+
+**Copy the bBox.fmx file to the Script Engine plug-in folder at:**
+
+   `/opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/`
+
+**Best to make sure FMS has full access:**
+
+   `sudo chown fmserver:fmsadmin /opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/bBox.fmx`
+
+**Install plug-in dependencies:**
+
+   sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.1
+
+
+### UBUNTU 24 INSTALLATION (intel & ARM)
+
+# Because of the dependencies, it will often be best to copy the plug-in rather than using the Install Plug-in script step.
+
+# FMS Script Engine plug-ins are located at:
+
+   /opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/
+
+# Give FMS full access:
+
+   sudo chown fmserver:fmsadmin /opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/bBox.fmx
+
+# Python 3.11 is not normally available for Ubuntu 20, so we must add an additional repo.
+# Also install JavaScriptCore and libobj dependency
+
+   sudo apt-get -y install software-properties-common -y
+   sudo add-apt-repository ppa:deadsnakes/ppa
+   sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.0-18 libobjc4
+
+
 
 Then ensure FMS has file access:
 
