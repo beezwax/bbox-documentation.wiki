@@ -40,7 +40,7 @@ The table below lists the parameter that should be used with bBox_LastError (if 
 | bBox_WebView*          | N/A | N/A            | "?" on error                                      |
 | bBox_XPath             |  -4 | "xpath"        |                                                   |
 
-As an example, you would use this to check for an error from your shell script:
+As an example, you would use this to check for an error from your shell script or command:
 
 `bBox_LastError ("POSIX")`
 
