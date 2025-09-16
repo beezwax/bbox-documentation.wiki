@@ -13,6 +13,10 @@ FileMaker can pass bBox data in a number of formats. These are:
 
 Frequently, bBox functions will convert non-Text data to use their text equivalent. For instance, if the `bBox_Shell` function is passed a FileMaker value with a native type of Numeric containing `1234` it will first be converted to a string “1234”, since the shell's CLI interface does not work with anything other than text.
 
+If you'd like to know more about a parameters native type you can use the `bBox_ReferenceInfo` function to find out more.
+
+## File Paths
+
 For functions or script steps expecting a path, these will always be in POSIX format. Paths from FileMaker functions like Get (DocumentsFolder) will need to be converted into its POSIX equivalent using FileMaker's `ConvertFromFileMakerPath` function before passing in to a bBox function or script step.
 
 If you need to pass a file in a container or text file as a result, the `bBox_FileWrite` or bBox_FileRead` functions may be helpful.
@@ -39,16 +43,12 @@ A few things to note here. First, all files written out this way will have a .bi
 
 If server-side, only run this when there aren’t any other scripts running and using the files there.
 
-FileMaker, Line Endings, and Character Encoding
+## FileMaker, Line Endings, and Character Encoding
 
 FileMaker has several conventions that are likely to cause issues with functions expecting New Line (ASCII 10) line breaks.
 
 First and foremost, FileMaker will strip out line breaks completely with string literals. Because of this, always store scripts or other line delimited text in database text fields, use the Insert Text script step, or store text in a container field.
 
-
-
 Even in cases where line endings are preserved by FileMaker, it defaults to using a Carriage Return for all line breaks. Any text going to or from a bBox function expecting POSIX formatted text will often not handle this correctly. Here however bBox typically defaults to translating the line endings for you. If needed, you may be able to override this translation by setting the necessary flag in a function’s mode parameter. See the [function documentation](https://www.beezwax.net/bbox-functions) page for details.
-
-
 
 Finally, many POSIX commands expect UTF-8 encoded text. If you are using text that requires 16 or 32 bit Unicode characters they may not translate into a UTF-8 equivalent, and will be stripped out of the text when it is converted.
