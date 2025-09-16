@@ -1,4 +1,4 @@
-### bBox Errors
+## Errors
 
 Nearly all functions may return some sort of error result. For a few functions, different types of errors can be returned in different ways.
 
@@ -9,7 +9,9 @@ Most functions return their errors with the `bBox_LastError` function. It accept
 For shell related functions (`bBox_Shell`, `bBox_Bash`, `bBox_Zsh`) the mode flags used may affect error handling. For instance, a mode flag of `32` will mean that output sent to stderr, which is normally ignored, will be included in the output of the bBox function. This can be a problem with production code, but can be useful when debugging.
 
 
-## Trouble-shooting Loading Issues
+## Trouble-shooting
+
+### Loading Issues
 
 The most likely cause of problems with FileMaker Pro or FileMaker Server not loading the bBox plug-in are missing dependencies.
 
@@ -22,6 +24,22 @@ The following commands can tell us if any direct dependencies are missing:
 For `ldd`, look for any lines that say "lib not found".
 
 Additionally, newer versions of FileMaker Server have gotten much better at logging why plug-ins are not loading in its Event log.
+
+### Checking Versions
+
+**FileMaker**: use the [bBox_Version](https://www.beezwax.net/bbox-version) function
+
+**FileMaker**: use the [Get (InstalledPlugins)](https://help.claris.com/en/pro-help/content/get-installedfmplugins.html) function
+
+Linux: readelf -d "/opt/FileMaker/FileMaker Server/Database Server/Extensions/bBox.fmx" | grep SONAME | grep -o "\[.*\]"
+
+**macOS**: Check bBox version with Terminal (edit to use the correct FMP version):
+
+` /usr/libexec/PlistBuddy -c "Print CFBundleShortVersionString" ~/Library/Application\ Support/FileMaker/FileMaker\ Pro/22.0/Extensions/bBox.fmplugin/Contents/Info.plist`
+
+**macOS**: Check what the minimum OS supported OS version for bBox (edit to use the correct FMP version):
+
+`otool -l ~/Library/Application\ Support/FileMaker/FileMaker\ Pro/22.0/Extensions/bBox.fmplugin/Contents/MacOS/bBox | grep minos`
 
 ## Related
 
