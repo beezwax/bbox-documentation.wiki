@@ -1,31 +1,39 @@
-The bBox plug-in requires a recent version of macOS or Ubuntu 20, 22, or 24. Basic plug-in compatibility checked back to FileMaker 21.0, but older versions of FileMaker may still work.
+The bBox plug-in requires a recent version of macOS or Ubuntu Server. There is no Windows version at this time.
+
+Basic plug-in compatibility checked back to FileMaker 21.0, but older versions of FileMaker may still work.
 
 The bBox Plug-in Demo file requires at least FileMaker Pro or Server 20.0. 
 
-See the [Installation](https://www.beezwax.net/bbox-wiki-installation) page for full requirements and installation information, as well as any documentation that comes with your download.
+
+## Downloading
+
+You can get the latest version by submitting a request at:
+
+**https://beezwax.net/forms/download/bbox**
+
+The plug-in is free, and no information is required, but leaving some contact information will be helpful if you have questions or want to hear about future updates.
 
 
 ## Minimum Requirements
 
-macOS 13.0 – 16.0
-Ubuntu Linux 20, 22, or 24
-FileMaker Client versions 20 – 22.x
-FileMaker Server versions 20 – 22.x (including PSoS, script schedules, CWP, WebDirect)
-bBox should work with FMP/FMS 19.6, but this is no longer tested.
+* macOS 13.0 – 16.0
+* Ubuntu Linux 20, 22, or 24
+* FileMaker Client versions 21 – 22.x
+* FileMaker Server versions 21 – 22.x (including PSoS, script schedules, CWP, WebDirect)
+
+bBox should work with older versions of FileMaker or older OS versions, but this is no longer tested.
 
 Ubuntu support added in 0.98.06. M1/Apple Silicon support added in 0.98.07. Ubuntu ARM added for version 1.05.
-
-Older versions of operating systems or FileMaker may still work, but are not tested.
 
 If using earlier versions of FileMaker or macOS, version bBox 0.97 may still be downloaded at [bBox_0.97_FMP_plug-in.dmg](http://beezwax.net/downloads/bBox_0.97_FMP_plug-in.dmg).
 
 ## Plug-in Installation (Client)
 
-The demo file will install the plug-in if needed on both client and server (plug-in installation must be enabled on server).
+The demo file will install the plug-in if needed on both client and server (macOS only). Server installs require the *FileMaker Script Engine Plug-ins* option and and the *Install Plug-in File Script Step* option to both be enabled in FMS' Admin Console.
 
 You can install manually for an individual user by starting at their home directory, and putting it in:
 
-Library/Application Support/FileMaker/FileMaker Pro/{version number}
+`Library/Application Support/FileMaker/FileMaker Pro/{version number}`
 
 There is a debug version of the plug-in in the DEBUG folder, which may be helpful for debugging some issues. It will send extra output to the system log, which you can view using the Console application in /Applications/Utilities or the log command in Terminal.
 
