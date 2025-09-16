@@ -40,6 +40,14 @@ The table below lists the parameter that should be used with bBox_LastError (if 
 | bBox_WebView*          | N/A | N/A            | "?" on error                                      |
 | bBox_XPath             |  -4 | "xpath"        |                                                   |
 
+As an example, you would use this to check for an error from your shell script:
+
+`bBox_LastError ("POSIX")`
+
+But this to check for a DuckDB error:
+
+`bBbox_LastError ($ref) // where $ref was reference # returned by bBox_DuckDBOpen`
+
 ## Trouble-shooting
 
 ### Loading Issues
