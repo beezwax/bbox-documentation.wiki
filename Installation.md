@@ -5,10 +5,9 @@ The bBox Plug-in Demo file requires at least FileMaker Pro or Server 20.0.
 See the [Installation](https://www.beezwax.net/bbox-wiki-installation) page for full requirements and installation information, as well as any documentation that comes with your download.
 
 
+## Minimum Requirements
 
-## Requirements
-
-macOS 12.1 – 15.5
+macOS 13.0 – 16.0
 Ubuntu Linux 20, 22, or 24
 FileMaker Client versions 20 – 22.x
 FileMaker Server versions 20 – 22.x (including PSoS, script schedules, CWP, WebDirect)
@@ -16,7 +15,9 @@ bBox should work with FMP/FMS 19.6, but this is no longer tested.
 
 Ubuntu support added in 0.98.06. M1/Apple Silicon support added in 0.98.07. Ubuntu ARM added for version 1.05.
 
-If using earlier versions of FileMaker or macOS, version bBox 0.97 may still be downloaded at bBox_0.97_FMP_plug-in.dmg.
+Older versions of operating systems or FileMaker may still work, but are not tested.
+
+If using earlier versions of FileMaker or macOS, version bBox 0.97 may still be downloaded at [bBox_0.97_FMP_plug-in.dmg](http://beezwax.net/downloads/bBox_0.97_FMP_plug-in.dmg).
 
 ## Plug-in Installation (Client)
 
