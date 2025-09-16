@@ -71,9 +71,9 @@ The following functions and/or script steps have special requirements on Linux.
 * bBox_Ruby
 * bBox_Zsh
 
-**The following Python & JavaScriptCore dependencies MUST be installed or the plug-in will not load.** Later sections will cover optional dependencies.
+**The Python & JavaScriptCore dependencies below MUST be installed or the plug-in will not load.** Later sections will cover optional dependencies.
 
-=== UBUNTU 20 INSTALLATION ===
+### UBUNTU 20 INSTALLATION
 
 **Copy the bBox.fmx file to the Script Engine plug-in folder at:**
 
@@ -90,7 +90,7 @@ The following functions and/or script steps have special requirements on Linux.
    `sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.0-18 libobjc4`
 
 
-### UBUNTU 22 INSTALLATION (intel & ARM) ===
+### UBUNTU 22 INSTALLATION (intel & ARM)
 
 **Copy the bBox.fmx file to the Script Engine plug-in folder at:**
 
@@ -107,24 +107,19 @@ The following functions and/or script steps have special requirements on Linux.
 
 ### UBUNTU 24 INSTALLATION (intel & ARM)
 
-# Because of the dependencies, it will often be best to copy the plug-in rather than using the Install Plug-in script step.
+**Copy the bBox.fmx file to the Script Engine plug-in folder at:**
 
-# FMS Script Engine plug-ins are located at:
+   `/opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/`
 
-   /opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/
-
-# Give FMS full access:
+**Give FMS full access:**
 
    sudo chown fmserver:fmsadmin /opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/bBox.fmx
 
-# Python 3.11 is not normally available for Ubuntu 20, so we must add an additional repo.
-# Also install JavaScriptCore and libobj dependency
+**Python 3.11 is not normally available for Ubuntu 20, so we must add an additional repo. Also install JavaScriptCore and libobj dependencies.**
 
    sudo apt-get -y install software-properties-common -y
    sudo add-apt-repository ppa:deadsnakes/ppa
    sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.0-18 libobjc4
-
-
 
 Then ensure FMS has file access:
 
@@ -134,7 +129,7 @@ If upgrading the bBox version it is often needed to restart FileMaker Pro, or on
 
 The FMS script engine can be restarted with this:
 
-fmsadmin restart fmse
+`fmsadmin restart fmse`
 
 
 ## Demo File Installation
