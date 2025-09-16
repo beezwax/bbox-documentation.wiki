@@ -19,6 +19,10 @@ The following commands can tell us if any direct dependencies are missing:
 
 **Linux**:  `ldd '/opt/FileMaker/FileMaker Server/Database Server/Extensions/bBox.fmx`
 
+For `ldd`, look for any lines that say "lib not found".
+
+Additionally, newer versions of FileMaker Server have gotten much better at logging why plug-ins are not loading in its Event log.
+
 ## Related
 
 * [bBox_LastError](https://www.beezwax.net/bbox-lasterror)
