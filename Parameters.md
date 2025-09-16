@@ -17,7 +17,7 @@ If you'd like to know more about a parameters native type you can use the `bBox_
 
 ## File Paths
 
-For functions or script steps expecting a path, these will always be in POSIX format. Paths from FileMaker functions like Get (DocumentsFolder) will need to be converted into its POSIX equivalent using FileMaker's `ConvertFromFileMakerPath` function before passing in to a bBox function or script step.
+For functions or script steps expecting a path, these will always be in POSIX format. Paths from FileMaker functions like `Get (DocumentsFolder)` will need to be converted into its POSIX equivalent using FileMaker's `ConvertFromFileMakerPath` function before passing in to a bBox function or script step.
 
 If you need to pass a file in a container or text file as a result, the `bBox_FileWrite` or bBox_FileRead` functions may be helpful.
 `
@@ -34,14 +34,20 @@ Alternately, starting with version 0.97, a number of functions have shortcuts th
 * bBox_Sips function
 * bBox_Zsh function & script step
 
-When a container reference is passed in, the container’s file will be written out to the system's /tmp directory using a name in the form of bBox_posix_XXXXXXXXX.bin, where XXXXXXXXX is replaced with randomized characters and will never conflict with an existing file. The file path is then used as a replacement for the parameter. In the example below, the file in the container field reference will be written out to the file system, and Bash will receive the path as its parameter instead. The stat command will then be executed by Bash, and stat’s output will be returned:
+When a container reference is passed in, the container’s file will be written out to the system's /tmp directory using a name in the form of `bBox_file_XXXXXXXXX.bin`, where XXXXXXXXX is replaced with randomized characters and will never conflict with an existing file. The file path is then used as a replacement for the parameter. In the example below, the file in the container field reference will be written out to the file system, and Bash will receive the path as its parameter instead. The stat command will then be executed by Bash, and stat’s output will be returned:
   `bBox_Bash(0; "stat $1"; "-s"; RESOURCE::file)`
 
 A few things to note here. First, all files written out this way will have a .bin extension, regardless of their file type or original name. If a .zip file, and the unzip mode is set, a directory will be created instead. Finally, these files are typically purged by the OS after three days, or the next reboot. If working with larger files you may want to purge them periodically before then, possibly by running a command like:
 
-`bBox_Bash(0; "rm /tmp/bBox_posix_*")`
+`bBox_Bash(0; "rm /tmp/bBox_file_*")`
 
-If server-side, only run this when there aren’t any other scripts running and using the files there.
+If server-side, only run this when there aren’t any other scripts running and using the files there. Note that older versions of bBox used `bBox_posix_` as the prefix. 
+
+A more careful approach if running server-side would be this version, which only deletes files after they've been unchanged for 180 minutes:
+
+`find /tmp -type f -mmin +180 -name 'bBox_file_*' -delete # Ubuntu version`
+
+`find /private/tmp -type f -mmin +180 -name 'bBox_file_*' -delete # macOS version`
 
 ## FileMaker, Line Endings, and Character Encoding
 
