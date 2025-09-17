@@ -36,6 +36,7 @@ The table below lists the parameter that should be used with bBox_LastError (if 
 | bBox_Ruby              |  -5 | "posix"        |                                                   |
 | bBox_ReferenceInfo     | N/A | N/A            |                                                   |
 | bBox_SessionInfo       |  -8 | "util"         |                                                   |
+| bBox Schema Notifications|  -8 | "util"         |                                                   |
 | bBox_Shell             |  -1 | "posix"        |                                                   |
 | bBox_Sysctl            |  -1 | "posix"        |                                                   |
 | bBox_ThreadInfo        | N/A | N/A            |                                                   |
