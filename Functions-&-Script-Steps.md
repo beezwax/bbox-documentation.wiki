@@ -4,6 +4,8 @@
 
 These work much like their function based counterparts, and often call the exact same code internally. However, some simplification may be required for them to work as script steps, so for more complex scenarios also check for an equivalent function.
 
+For much of this documentation, information on functions and script steps will be interchangeable.
+
 * bBox Applescript
 * bBox Bash
 * bBox Curl (version 0.98+)
