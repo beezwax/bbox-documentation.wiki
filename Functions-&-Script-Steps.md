@@ -1,6 +1,6 @@
-For bBox Version 1.06
+**For bBox Version 1.06**
 
-FileMaker Script Step List
+## Script Step List
 
 These work much like their function based counterparts, and often call the exact same code internally. However, some simplification may be required for them to work as script steps, so for more complex scenarios also check for an equivalent function.
 
