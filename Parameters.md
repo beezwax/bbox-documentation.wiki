@@ -19,8 +19,10 @@ If you'd like to know more about a parameters native type you can use the `bBox_
 
 For functions or script steps expecting a path, these will always be in POSIX format. Paths from FileMaker functions like `Get (DocumentsFolder)` will need to be converted into its POSIX equivalent using FileMaker's `ConvertFromFileMakerPath` function before passing in to a bBox function or script step.
 
+## Container Field References
+
 If you need to pass a file in a container or text file as a result, the `bBox_FileWrite` or bBox_FileRead` functions may be helpful.
-`
+
 Alternately, starting with version 0.97, a number of functions have shortcuts that allow you to use container references as parameters. These are:
 
 * bBox_Bash function & script step
