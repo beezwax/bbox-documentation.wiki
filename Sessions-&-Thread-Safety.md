@@ -18,9 +18,11 @@ Below is a list of some exceptions to be aware of:
 
 `bBox_LastError`: result is session safe for most cases; for DuckDB it is also thread safe
 
-`bBox_JavaScript`: session and thread safe, but bBox_LastError(-5) is only session safe
+`bBox_JavaScript`: session and thread safe, but `bBox_LastError("JS")` is only session safe
 
-`bBox_Python*`: these functions are not thread or session safe
+`bBox_JavaScriptNode`: session & thread safe
+
+`bBox_PythonExecute` & `bBox_PythonEval`: these functions are not thread or session safe
 
 `bBox_Python3Run`: thread safe
 
