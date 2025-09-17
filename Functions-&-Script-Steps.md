@@ -8,7 +8,7 @@ These work much like their function based counterparts, and often call the exact
 
 For much of this documentation, information on functions and script steps will be interchangeable.
 
-* bBox Applescript
+* [bBox Applescript](https://github.com/beezwax/bbox-documentation/wiki/bBox_Applescript)
 * bBox Bash
 * bBox Curl (version 0.98+)
 * bBox DuckDB Run
@@ -49,7 +49,7 @@ For much of this documentation, information on functions and script steps will b
 
 ## Function List
 
-[bBox_Applescript (mode; script {; handler; param1; param2} )](https://www.beezwax.net/bbox-applescript)
+[bBox_Applescript (mode; script {; handler; param1; param2} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_Applescript)
 
 [bBox_Bash ( mode; text {; param1; …; param5} )](http://www.beezwax.net/bbox-bash)
 
