@@ -13,7 +13,7 @@
   * text result of the SQL expression, or "?" if there was an error
 
 * Error:
-  * bBox_LastError ("sql")
+  * bBox_LastError ("utility")
 
 ***
 
