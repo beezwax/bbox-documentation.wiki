@@ -1,6 +1,8 @@
 For more information on bBox, select one of the links below or to the right.
 
-**[Main Documentation Page](https://github.com/beezwax/bbox-documentation)**
+**[Documentation](https://github.com/beezwax/bbox-documentation)**
 
-**[Product Page](https://www.beezwax.net/products/bbox)**
+**[Download Form](https://beezwax.net/forms/download/bbox)**
+
+**[Product Page](https://beezwax.net/products/bbox)**
 
