@@ -53,7 +53,7 @@ A more careful approach if running server-side would be this version, which only
 
 FileMaker has several conventions that are likely to cause issues with functions expecting New Line (ASCII 10) line breaks.
 
-First and foremost, FileMaker will strip out line breaks completely with string literals. Because of this, always store scripts or other line delimited text in database text fields, use the Insert Text script step, or store text in a container field.
+First and foremost, FileMaker will strip out line breaks completely with string literals. Because of this, always store scripts or other line delimited text in database text fields, use the `Insert Text` script step, or store text in a container field.
 
 Even in cases where line endings are preserved by FileMaker, it defaults to using a Carriage Return for all line breaks. Any text going to or from a bBox function expecting POSIX formatted text will often not handle this correctly. Here however bBox typically defaults to translating the line endings for you. If needed, you may be able to override this translation by setting the necessary flag in a function’s mode parameter. See the [function documentation](https://www.beezwax.net/bbox-functions) page for details.
 
