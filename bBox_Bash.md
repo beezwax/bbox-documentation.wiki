@@ -31,10 +31,10 @@ Compatibility: Client, macOS, Server, Ubuntu, WebDirect, WPE
 
 ***
 
-Execute commands using the Bash shell. This is a superset of what the bBox_Shell function does, since command line options can be supplied to the interpreter, and you can use commands and functions specific to Bash that aren’t in sh.
+Execute commands using the Bash shell. This is a superset of what the `bBox_Shell` function does, since command line options can be supplied to the interpreter, and you can use commands and functions specific to Bash that aren’t in sh.
 
 You can use Bash’s -s option to help send parameters directly to commands you are executing.
 
 Watch out for character encoding issues! By default, Bash will be using “c” for its character encoding, which only handles ASCII characters. This will cause problems with any high-bit or multibyte UTF-8 characters.
 
-This function supports [container field references](https://github.com/beezwax/bbox-documentation/wiki/Parameters). macOS now defaults to using Zsh, and its version of Bash is now quite a bit behind what is on Linux, so on macOS you may want to use bBox_Zsh instead. Zsh is also available on Ubuntu, but not installed by default.
+This function supports [container field references](https://github.com/beezwax/bbox-documentation/wiki/Parameters). macOS now defaults to using Zsh, and its version of Bash is now quite a bit behind what is on Linux, so on macOS you may want to use `bBox_Zsh` instead. Zsh is also available on Ubuntu, but is not installed by default.
