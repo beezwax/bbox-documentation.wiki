@@ -109,13 +109,13 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_PythonGetVar ( name )](https://www.beezwax.net/bbox-pythongetvar) 
 
-[bBox_PythonSetVar ( name; value {; type} )](https://www.beezwax.net/bbox-pythonsetvar)
+[bBox_PythonSetVar ( name; value {; type} )](https://beezwax.net/bbox-pythonsetvar)
 
 [bBox_ReferenceInfo( reference )](https://www.beezwax.net/bbox-referenceinfo)
 
-[bBox_Ruby( mode; text; param1 {; param2; …; param5} )](https://www.beezwax.net/bbox-ruby)
+[bBox_Ruby( mode; text; param1 {; param2; …; param5} )](https://beezwax.net/bbox-ruby)
 
-bBox Schema Notifications [ param1; param2 {; ...} )
+[bBox Schema Notifications [ type; pathOrURL; Script Name; Credentials ]](https://github.com/beezwax/bbox-documentation/wiki/bBox-Schema-Notifications)
 
 [bBox_Scp( param1; param2 {; ...} )](https://www.beezwax.net/bbox-scp)
 
