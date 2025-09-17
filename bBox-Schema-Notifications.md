@@ -17,11 +17,11 @@
 
 ***
 
-First appeared in: 1.4
+First appeared in: 1.05
 
-Examples in demo file: 2 (FM scripts only)
+Examples in demo file: 1 example DuckDB query, 4 FileMaker scripts
 
-Compatibility:   WPE, WebDirect, Ubuntu, Server, macOS
+Compatibility: WPE, WebDirect, Ubuntu, Server, macOS
 
 ***
 
