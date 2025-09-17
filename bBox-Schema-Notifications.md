@@ -1,19 +1,20 @@
 **`bBox Schema Notifications [ type; pathOrURL; Script Name; Credentials ]`**
 
-* Parameters:
-  * type: "DuckDB", "OData", or "Syslog"
-  * pathOrURL
-    * DuckDB: the POSIX file path for the DuckDB database file, or "" for in memory
-    * OData: URL for the FileMaker Server
-    * Syslog: parameter not used
-   * Script Name: for OData only, the name of the script
-   * Credentials: for OData only, the OData account name & password
+```
+Parameters:
+  Type: "DuckDB", "OData", or "Syslog"
+  PathOrURL
+    DuckDB: the POSIX file path for the DuckDB database file, or "" for in memory
+    OData: URL for the FileMaker Server
+    Syslog: parameter not used
+  Script Name: for OData only, the name of the script
+  Credentials: for OData only, the OData account name & password
 
-* Result:
-  * text result of the SQL expression, or "?" if there was an error
+Result:
+  text result of the SQL expression, or "?" if there was an error
 
-* Error:
-  * bBox_LastError ("utility")
+Error:
+  bBox_LastError ("utility")
 
 ***
 
@@ -26,6 +27,8 @@ Compatibility: WPE, WebDirect, Ubuntu, Server, macOS
 ***
 
 This script enables or disables schema change notifications on a FileMaker Server. These events have a JSON payload that indicates what area was changed. Often a single change by a developer will trigger multiple events.
+
+There is no equivalent function for this script step.
 
 ## Syslog Notifications
 
