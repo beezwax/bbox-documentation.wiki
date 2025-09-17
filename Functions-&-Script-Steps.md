@@ -1,5 +1,7 @@
 **For bBox Version 1.06**
 
+***
+
 ## Script Step List
 
 These work much like their function based counterparts, and often call the exact same code internally. However, some simplification may be required for them to work as script steps, so for more complex scenarios also check for an equivalent function.
@@ -34,6 +36,8 @@ For much of this documentation, information on functions and script steps will b
 * bBox WebView Evaluate JS
 * bBox WebView Load HTML
 * bBox Zsh
+
+***
 
 ## Function List
 
@@ -167,7 +171,7 @@ bBox Schema Notifications [ param1; param2 {; ...} )
 
 [bBox_Zsh( mode; text {; …} )](https://www.beezwax.net/bbox-zsh)
 
- 
+***
 
 ## JavaScript Functions
 
