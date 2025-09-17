@@ -181,13 +181,17 @@ For much of this documentation, information on functions and script steps will b
 
 ***
 
-## [JavaScript Native Functions](https://github.com/beezwax/bbox-documentation/wiki/Java-Script-Functions)
+## [JavaScript Native Functions](https://github.com/beezwax/bbox-documentation/wiki/JavaScript-Native-Functions)
 
 Functions provided by the `fm` class to call FileMaker from JavaScript.
+
+***
 
 ## [Python Native Functions](https://github.com/beezwax/bbox-documentation/wiki/Python-Native-Functions)
 
 Functions provided by the `fm` class to call FileMaker from Python
+
+***
 
 ## Appendix
 
