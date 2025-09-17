@@ -11,27 +11,35 @@ For much of this documentation, information on functions and script steps will b
 * bBox Applescript
 * bBox Bash
 * bBox Curl (version 0.98+)
+* bBox DuckDB Run
 * bBox Perform Script
 * bBox Execute SQL
 * bBox File Read
 * bBox File Status
+* bBox File Symlink
+* bBox File Write
 * bBox Get Character Style
 * bBox GraphicsMagick (version 0.98+)
 * bBox Grep
 * bBox File Symlink
 * bBox File Write
 * bBox JavaScript
+* bBox JQ
 * bBox Mac Notification
-* bBox Text Window Action
-* bBox Text Window Open
 * bBox Pasteboard Flavors
 * bBox Pasteboard Get
 * bBox Pasteboard Set
+* bBox Perform Keystroke
+* bBox Perform Script
 * bBox Python3 Run
 * bBox Schema Notifications
 * bBox Sips
 * bBox Select Menu Item
 * bBox Syslog
+* bBox Syslog Close
+* bBox Syslog Open
+* bBox Text Window Action
+* bBox Text Window Open
 * bBox Version
 * bBox WebView Evaluate JS
 * bBox WebView Load HTML
