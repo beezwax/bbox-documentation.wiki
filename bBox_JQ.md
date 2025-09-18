@@ -39,9 +39,3 @@ On Ubuntu, the jq package must be installed before using:
 ```
 sudo apt install jq
 ```
-
-––––––––––
-
-[bBox Functions](https://www.beezwax.net/bbox-functions)
-
-[bBox Wiki](https://www.beezwax.net/bbox-wiki-main)
