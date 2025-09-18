@@ -1,4 +1,4 @@
-**`bBox_PerformKeystrokes( text {; ...} )`
+**`bBox_PerformKeystrokes( text {; ...} )`**
 ```
 Parameters:
    text: one or more text parameters with characters to key in
@@ -27,8 +27,11 @@ Key in the text parameters as if typed by user. This includes escape codes to en
 To use a command key combination, the first character in the parameter must be an “@” (at symbol). After that, one or more key modifiers are then used. These are:
 
 `^` – Control
+
 `_` – Option
+
 `$` – Shift
+
 `~` – 0.5 second pause
 
 
