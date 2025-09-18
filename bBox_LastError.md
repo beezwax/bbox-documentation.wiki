@@ -50,5 +50,5 @@ The reference values to use are the following:
 
 • bBox_Pasteboard*, bBox_GetCharacterStyle: "util"
 
-• bBox_SQLite: use reference number returned after open, exec, or close functions (this will be a positive number)
+• bBox_DuckDB: use reference number returned by `bBox_DuckDBOpen` (this will be a positive number)
 
