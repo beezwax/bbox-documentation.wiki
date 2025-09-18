@@ -19,7 +19,7 @@ First appeared in: 0.51
 Examples in demo file: 3
 
 Compatibility:  Client, macOS, Server, Ubuntu, WebDirect, WPE
-```
+
 ***
 
 Return the value of a named Python global variable. Defaults to using string as type, but this can be specified to avoid (for instance) converting a Python numeric value to a string.
