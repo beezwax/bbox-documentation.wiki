@@ -9,7 +9,7 @@ These work much like their function based counterparts, and often call the exact
 For much of this documentation, information on functions and script steps will be interchangeable.
 
 * [bBox Applescript](https://github.com/beezwax/bbox-documentation/wiki/bBox_Applescript)
-* bBox Bash
+* [bBox Bash](https://github.com/beezwax/bbox-documentation/wiki/bBox_Bash)
 * bBox Curl (version 0.98+)
 * bBox DuckDB Run
 * bBox Perform Script
@@ -65,7 +65,7 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_DuckDBOpen ( path; {; options} )](https://www.beezwax.net/bbox-sqliteopen)
 
-[bBox_EvaluateList (values; expression {; delimiter} )](https://www.beezwax.net/bbox-evaluatelist)
+[bBox_EvaluateList (values; expression {; delimiter} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_EvaluateList)
 
 [bBox_ExecuteSQL (filename; sqlQuery {; columnSeparator; rowSeparator; arguments…} )](https://www.beezwax.net/bbox-executesql)
 
