@@ -3,11 +3,15 @@
 Parameters:
    expression: the first JavaScript statement or expression
    delimiter: demarcates results for each expression, or a null string
-   param3…param16: additional JavaScript expressions using same contextResult:
+   param3…param16: additional JavaScript expressions using same context
+
+Result:
    output returned by JavaScript as text
 
 Error:
-   bBox_LastError (-5)Script Step:
+   bBox_LastError ("JS")
+
+Script Step:
    none
 ```
 
