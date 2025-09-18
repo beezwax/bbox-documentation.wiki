@@ -10,7 +10,7 @@ For much of this documentation, information on functions and script steps will b
 
 * [bBox Applescript](https://github.com/beezwax/bbox-documentation/wiki/bBox_Applescript)
 * [bBox Bash](https://github.com/beezwax/bbox-documentation/wiki/bBox_Bash)
-* bBox Curl (version 0.98+)
+* [bBox Curl (version 0.98+)](https://github.com/beezwax/bbox-documentation/wiki/bBox_Curl)
 * bBox DuckDB Run
 * bBox Perform Script
 * bBox Execute SQL
@@ -19,11 +19,11 @@ For much of this documentation, information on functions and script steps will b
 * bBox File Symlink
 * bBox File Write
 * bBox Get Character Style
-* bBox GraphicsMagick (version 0.98+)
+* [bBox GraphicsMagick (version 0.98+)](https://github.com/beezwax/bbox-documentation/wiki/bBox_GraphicsMagick)
 * bBox Grep
 * bBox File Symlink
 * bBox File Write
-* bBox JavaScript
+* [bBox JavaScript](https://github.com/beezwax/bbox-documentation/wiki/bBox_JavaScript)
 * bBox JQ
 * bBox Mac Notification
 * bBox Pasteboard Flavors
@@ -51,9 +51,9 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_Applescript (mode; script {; handler; param1; param2} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_Applescript)
 
-[bBox_Bash ( mode; text {; param1; …; param5} )](http://www.beezwax.net/bbox-bash)
+[bBox_Bash ( mode; text {; param1; …; param5} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_Bash)
 
-[bBox_Curl ( param1 {; param2; …; param5} )](http://www.beezwax.net/bbox-curl)
+[bBox_Curl ( param1 {; param2; …; param5} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_Curl)
 
 [bBox_CurrentTime ( {format} ) ](https://www.beezwax.net/bbox-currenttime)
 
@@ -81,21 +81,21 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_GetCharacterStyle ( text; position )](https://www.beezwax.net/bbox-getcharacterstyle)
 
-[bBox_GraphicsMagick( mode; param1; param2 {; param3; …} )](https://www.beezwax.net/bbox-graphicsmagick)
+[bBox_GraphicsMagick( mode; param1; param2 {; param3; …} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_GraphicsMagick)
 
 [bBox_Grep ( mode; text; param1 {; param2; param3}; )](https://www.beezwax.net/bbox-grep)
 
-[bBox_JavaScript ( expression {; delimiter; …}; )](https://www.beezwax.net/bbox-javascript) 
+[bBox_JavaScript ( expression {; delimiter; …}; )](https://github.com/beezwax/bbox-documentation/wiki/bBox_JavaScript) 
 
-[bBox_JavaScriptNode ( mode; text; script {; param1; …}; )](https://www.beezwax.net/bbox-javascriptnode) 
+[bBox_JavaScriptNode ( mode; text; script {; param1; …}; )](https://github.com/beezwax/bbox-documentation/wiki/bBox_JavaScriptNode) 
 
-[bBox_JQ ( mode; text; param1 {; …} )](https://www.beezwax.net/bbox-jq)
+[bBox_JQ ( mode; text; param1 {; …} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_JQ)
 
-[bBox_LastError ( reference )](https://www.beezwax.net/bbox-lasterror) 
+[bBox_LastError ( reference )](https://github.com/beezwax/bbox-documentation/wiki/bBox_LastError) 
 
 [bBox_MacCalendar( operation {; parameter1; parameter2} )](https://www.beezwax.net/bbox-maccalendar)
 
-[bBox_MimeTypeForPath( path )](https://www.beezwax.net/bbox-mimetypeforpath)
+[bBox_MimeTypeForPath( path )](https://github.com/beezwax/bbox-documentation/wiki/bBox_MimeTypeForPath)
 
 [bBox_PasteboardFlavors ( {item} )](https://www.beezwax.net/bbox-pasteboardflavors)
 
