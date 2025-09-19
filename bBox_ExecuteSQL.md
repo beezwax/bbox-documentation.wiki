@@ -38,5 +38,5 @@ Set Variable [ $result; "bBox_ExecuteSQL (""; "SELECT category,name from EXAMPLE
 
 If you'd like the the result as a JSON array, you could do the same thing above as:
 ```
-Set Variable [ $result; bBox_JavaScript ("fm.executesql ('SELECT category,name from EXAMPLE')"; "JSON')") ]
+Set Variable [ $result; bBox_JavaScript ("fm.executesql ('SELECT category,name from EXAMPLE')"; "JSON") ]
 ```
