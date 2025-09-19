@@ -79,11 +79,11 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_FM_API_URL ](https://github.com/beezwax/bbox-documentation/wiki/bbox_FM_API_URL)
 
-[bBox_GetCharacterStyle ( text; position )](https://www.beezwax.net/bbox-getcharacterstyle)
+[bBox_GetCharacterStyle ( text; position )](https://github.com/beezwax/bbox-documentation/wiki/bbox-getcharacterstyle)
 
 [bBox_GraphicsMagick( mode; param1; param2 {; param3; …} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_GraphicsMagick)
 
-[bBox_Grep ( mode; text; param1 {; param2; param3}; )](https://www.beezwax.net/bbox-grep)
+[bBox_Grep ( mode; text; param1 {; param2; param3}; )](https://github.com/beezwax/bbox-documentation/wiki/bbox-grep)
 
 [bBox_JavaScript ( expression {; delimiter; …}; )](https://github.com/beezwax/bbox-documentation/wiki/bBox_JavaScript) 
 
@@ -99,9 +99,9 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_PasteboardFlavors ( {item} )](https://www.beezwax.net/bbox-pasteboardflavors)
 
-[bBox_PasteboardGet ( mode; item; flavor )](https://www.beezwax.net/bbox-pasteboardget)
+[bBox_PasteboardGet ( mode; item; flavor )](https://github.com/beezwax/bbox-documentation/wiki/bbox_pasteboardget)
 
-[bBox_PasteboardSet ( mode; flavor )](https://www.beezwax.net/bbox-pasteboardset)
+[bBox_PasteboardSet ( mode; flavor )](https://github.com/beezwax/bbox-documentation/wiki/bbox_pasteboardset)
 
 [bBox_PerformKeystrokes ( text {; …} )](https://www.beezwax.net/bbox-performkeystrokes)
 
@@ -109,19 +109,19 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_PythonCompile ( mode; script )](https://www.beezwax.net/bbox-pythoncompile)
 
-[bBox_PythonEval( reference; expression )](https://www.beezwax.net/bbox-pythoneval)
+[bBox_PythonEval( reference; expression )](https://github.com/beezwax/bbox-documentation/wiki/bbox_pythoneval)
 
-[bBox_PythonExecute ( mode )](https://www.beezwax.net/bbox-pythonexecute)
+[bBox_PythonExecute ( mode )](https://github.com/beezwax/bbox-documentation/wiki/bbox_pythonexecute)
 
-[bBox_PythonFinalize](https://www.beezwax.net/bbox-pythonfinalize)
+[bBox_PythonFinalize](https://github.com/beezwax/bbox-documentation/wiki/bbox_pythonfinalize)
 
-[bBox_PythonGetVar ( name )](https://www.beezwax.net/bbox-pythongetvar) 
+[bBox_PythonGetVar ( name )](https://github.com/beezwax/bbox-documentation/wiki/bbox_pythongetvar) 
 
-[bBox_PythonSetVar ( name; value {; type} )](https://beezwax.net/bbox-pythonsetvar)
+[bBox_PythonSetVar ( name; value {; type} )](https://beezwax.net/bbox_pythonsetvar)
 
-[bBox_ReferenceInfo( reference )](https://www.beezwax.net/bbox-referenceinfo)
+[bBox_ReferenceInfo( reference )](https://github.com/beezwax/bbox-documentation/wiki/bbox_referenceinfo)
 
-[bBox_Ruby( mode; text; param1 {; param2; …; param5} )](https://beezwax.net/bbox-ruby)
+[bBox_Ruby( mode; text; param1 {; param2; …; param5} )](https://github.com/beezwax/bbox-documentation/wiki/bbox_ruby)
 
 [bBox Schema Notifications [ type; pathOrURL; Script Name; Credentials ]](https://github.com/beezwax/bbox-documentation/wiki/bBox-Schema-Notifications)
 
@@ -155,9 +155,9 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_ThreadInfo](https://www.beezwax.net/bbox-threadinfo)
 
-[bBox_URLHandlerInfo ( scheme )](https://www.beezwax.net/bbox-urlhandlerinfo)
+[bBox_URLHandlerInfo ( scheme )](https://github.com/beezwax/bbox-documentation/wiki/bbox_urlhandlerinfo)
 
-[bBox_Version ( { versionFormat } )](https://www.beezwax.net/bbox-version)
+[bBox_Version ( { versionFormat } )](https://github.com/beezwax/bbox-documentation/wiki/bbox_version)
 
 [bBox_WebViewEstimatedProgress( window; webviewer )](https://www.beezwax.net/bbox-webviewestimatedprogress)
 
