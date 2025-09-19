@@ -33,5 +33,10 @@ Note that this can be run from any layout, and even target another (previously o
 An example of a simple expression is below. Since only a single SQL expression is expected, we don’t add a semicolon to the end of statement.
 
 ```
-Set Variable [ ""; $result; "bBox_ExecuteSQL ("SELECT category,name from EXAMPLE") ]
+Set Variable [ $result; "bBox_ExecuteSQL (""; "SELECT category,name from EXAMPLE") ]
+```
+
+If you'd like the the result as a JSON array, you could do the same thing above as:
+```
+Set Variable [ $result; bBox_JavaScript ("fm.executesql ('SELECT category,name from EXAMPLE')"; "JSON')") ]
 ```
