@@ -59,7 +59,7 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_DoScript (filename; scriptname ( {parameter} )](https://www.beezwax.net/bbox-doscript)
 
-[bBox_DuckDBClose ( reference )](https://www.beezwax.net/bbox-duckdbclose)
+[bBox_DuckDBClose ( reference )](https://github.com/beezwax/bbox-documentation/wiki/bbox_duckdbclose)
 
 [bBox_DuckDBExec ( reference; statement; {parameters…} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_DuckDBExec)
 
@@ -67,17 +67,17 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_EvaluateList (values; expression {; delimiter} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_EvaluateList)
 
-[bBox_ExecuteSQL (filename; sqlQuery {; columnSeparator; rowSeparator; arguments…} )](https://www.beezwax.net/bbox-executesql)
+[bBox_ExecuteSQL (filename; sqlQuery {; columnSeparator; rowSeparator; arguments…} )](https://github.com/beezwax/bbox-documentation/wiki/bbox_executesql)
 
-[bBox_FileRead ( path; type {; offset; filename} )](https://www.beezwax.net/bbox-fileread)
+[bBox_FileRead ( path; type {; offset; filename} )](https://github.com/beezwax/bbox-documentation/wiki/bbox_fileread)
 
-[bBox_FileStatus (path {; parameter} )](https://www.beezwax.net/bbox-filestatus)
+[bBox_FileStatus (path {; parameter} )](https://github.com/beezwax/bbox-documentation/wiki/bbox_filestatus)
 
-[bBox_FileSymLink (sourcePath; destinationPath {; useHardLink} )](https://www.beezwax.net/bbox-filesymlink) 
+[bBox_FileSymLink (sourcePath; destinationPath {; useHardLink} )](https://github.com/beezwax/bbox-documentation/wiki/bbox_filesymlink) 
 
-[bBox_FileWrite (data; path {; append} )](https://www.beezwax.net/bbox-filewrite)
+[bBox_FileWrite (data; path {; append} )](https://github.com/beezwax/bbox-documentation/wiki/bbox_filewrite)
 
-[bBox_FM_API_URL ](https://www.beezwax.net/bbox-FM-API-URL)
+[bBox_FM_API_URL ](https://github.com/beezwax/bbox-documentation/wiki/bbox_FM_API_URL)
 
 [bBox_GetCharacterStyle ( text; position )](https://www.beezwax.net/bbox-getcharacterstyle)
 
