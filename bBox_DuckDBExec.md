@@ -18,7 +18,7 @@ Script Step:
 
 First appeared in: 1.05
 
-Examples in demo file: 8
+Examples in demo file: 10
 
 Compatibility:   Client, macOS, Server, Ubuntu, WebDirect, WPE
 
