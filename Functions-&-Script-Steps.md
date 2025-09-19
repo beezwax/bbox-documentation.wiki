@@ -61,9 +61,9 @@ For much of this documentation, information on functions and script steps will b
 
 [bBox_DuckDBClose ( reference )](https://www.beezwax.net/bbox-duckdbclose)
 
-[bBox_DuckDBExec ( reference; statement; {parameters…} )](https://www.beezwax.net/bbox-sqliteexec)
+[bBox_DuckDBExec ( reference; statement; {parameters…} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_DuckDBExec)
 
-[bBox_DuckDBOpen ( path; {; options} )](https://www.beezwax.net/bbox-sqliteopen)
+[bBox_DuckDBOpen ( path; {; options} )](https://github.com/beezwax/bbox-documentation/wiki/bbox_DuckDBOpen)
 
 [bBox_EvaluateList (values; expression {; delimiter} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_EvaluateList)
 
