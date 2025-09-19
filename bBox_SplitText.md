@@ -37,7 +37,7 @@ As an example, if `$text` contains:
 4:Juram Yuring::510-555-1212
 5:::
 ```
-And your function call is:
+We can have a function call to replace (or keep) a line break at every colon character or every return character:
 ```
 bBox_SplitText ($text; 0; 9999; 0; ":"; ¶; ¶)
 ```
@@ -62,7 +62,7 @@ Juram Yuring
 
 
 ```
-But by changing `skipRepeats` to 1 we get:
+But by changing `skipRepeats` to 1 we get a result with the blank lines (eg, consecutive return characters) removed:
 ```
 1
 Adrian Banks
