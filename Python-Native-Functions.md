@@ -1,8 +1,20 @@
 These functions give Python scripts access to data in FileMaker.
 
+Before using you must import the class into your environment:
+
+```
+import fm
+```
+
 ### fm.evaluate (expression)
 
-Evaluate a FileMaker expression, returning any results as a Python object. Since FileMaker globals can be set with this (eg., `$$myGlobalName = "text"` ), it can be used both to set and get values from FileMaker.
+Evaluate a FileMaker expression, returning any results as a Python object. Since FileMaker globals can be set with this it can be used both to set and get values from FileMaker.
+
+Here's a trivial example of a Python function to set a FileMaker global:
+```
+def set_global_to_text():
+   fm.evaluate ('$$myGlobalName = "text"')
+``` 
 
 ### fm.executesql (expression, values=None)
 
