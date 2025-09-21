@@ -16,6 +16,8 @@ def set_global_to_text():
    fm.evaluate ('$$myGlobalName = "text"')
 ``` 
 
+This function does not work correctly in bBox 1.06.
+
 ### fm.executesql (expression, values=None)
 
 This Python function calls back to the FileMaker engine to evaluate your SQL expression, and returns a Python list object with the results.
