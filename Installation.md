@@ -84,11 +84,11 @@ The following functions and/or script steps have special requirements on Linux.
    `sudo chown fmserver:fmsadmin /opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/bBox.fmx`
 
 **Python 3.11 is not normally available for Ubuntu 20, so we must add an additional repo. Also install JavaScriptCore and libobj dependency.**
-
-   `sudo apt-get -y install software-properties-common -y`
-   `sudo add-apt-repository ppa:deadsnakes/ppa`
-   `sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.0-18 libobjc4`
-
+```
+sudo apt-get -y install software-properties-common -y
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.0-18 libobjc4
+```
 
 ### UBUNTU 22 INSTALLATION (intel & ARM)
 
