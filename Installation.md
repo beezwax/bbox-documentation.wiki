@@ -102,7 +102,7 @@ The following functions and/or script steps have special requirements on Linux.
 
 **Install plug-in dependencies:**
 
-   sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.1
+   `sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.1`
 
 
 ### UBUNTU 24 INSTALLATION (intel & ARM)
@@ -113,13 +113,13 @@ The following functions and/or script steps have special requirements on Linux.
 
 **Give FMS full access:**
 
-   sudo chown fmserver:fmsadmin /opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/bBox.fmx
+   `sudo chown fmserver:fmsadmin /opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/bBox.fmx
 
 **Python 3.11 is not normally available for Ubuntu 24, so we must add an additional repo. Also install JavaScriptCore and libobj dependencies.**
 
-   sudo apt-get -y install software-properties-common -y
-   sudo add-apt-repository ppa:deadsnakes/ppa
-   sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.1 libobjc4
+   `sudo apt-get -y install software-properties-common -y`
+   `sudo add-apt-repository ppa:deadsnakes/ppa`
+   `sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.1 libobjc4`
 
 Then ensure FMS has file access:
 
