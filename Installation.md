@@ -16,7 +16,7 @@ The plug-in is free, and no information is required, but leaving some contact in
 
 ## Minimum Requirements
 
-* macOS 13.0 – 16.0
+* macOS 13.0 – 26.2
 * Ubuntu Linux 20, 22, or 24
 * FileMaker Client versions 21 – 22.x
 * FileMaker Server versions 21 – 22.x (including PSoS, script schedules, CWP, WebDirect)
@@ -34,8 +34,6 @@ The demo file will install the plug-in if needed on both client and server (macO
 You can install manually for an individual user by starting at their home directory, and putting it in:
 
 `Library/Application Support/FileMaker/FileMaker Pro/{version number}`
-
-There is a debug version of the plug-in in the DEBUG folder, which may be helpful for debugging some issues. It will send extra output to the system log, which you can view using the Console application in /Applications/Utilities or the log command in Terminal.
 
 On macOS, most Python functions (but not bBox_Python3Run) are hard linked to the Python 3.13.x binaries available from the Python Software Foundation: https://www.python.org/downloads/macos/
 
