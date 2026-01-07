@@ -90,7 +90,7 @@ sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.0-18 libobjc4
 
 ### UBUNTU 22 INSTALLATION (intel & ARM)
 
-**Copy the bBox.fmx file to the Script Engine plug-in folder at:**
+**Copy the bBox.fmx file from the `Ubuntu 20` folder to the Script Engine plug-in folder at:**
 
    `/opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/`
 
@@ -105,7 +105,7 @@ sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.0-18 libobjc4
 
 ### UBUNTU 24 INSTALLATION (intel & ARM)
 
-**Copy the bBox.fmx file to the Script Engine plug-in folder at:**
+**Copy the bBox.fmx file in the `Ubuntu 22` or `Ubuntu 22 ARM` folder to the Script Engine plug-in folder at:**
 
    `/opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/`
 
@@ -116,12 +116,12 @@ sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.0-18 libobjc4
 **Python 3.11 is not normally available for Ubuntu 24, so we must add an additional repo. Also install JavaScriptCore and libobj dependencies.**
 ```
 sudo apt-get -y install software-properties-common -y
-sudo add-apt-repository ppa:deadsnakes/ppa`
+sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.1-0 libobjc4
 ```
 Then ensure FMS has file access:
 
-`sudo chown fmserver: '/opt/FileMaker/FileMaker Server/Database Server/Extensions/bBox.fmx'`
+`sudo chown fmserver: '/opt/FileMaker/FileMaker Server/Database Server/Extensions/bBox.fmx`
 
 If upgrading the bBox version it is often needed to restart FileMaker Pro, or on server, to restart the script engine.
 
