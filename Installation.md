@@ -121,7 +121,7 @@ sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.1-0 libobjc4
 ```
 Then ensure FMS has file access:
 
-`sudo chown fmserver: '/opt/FileMaker/FileMaker Server/Database Server/Extensions/bBox.fmx`
+`sudo chown fmserver: '/opt/FileMaker/FileMaker Server/Database Server/Extensions/bBox.fmx'`
 
 If upgrading the bBox version it is often needed to restart FileMaker Pro, or on server, to restart the script engine.
 
