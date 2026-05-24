@@ -2,51 +2,6 @@
 
 ***
 
-## Script Step List
-
-These work much like their function based counterparts, and often call the exact same code internally. However, some simplification may be required for them to work as script steps, so for more complex scenarios also check for an equivalent function.
-
-For much of this documentation, information on functions and script steps will be interchangeable.
-
-* [bBox Applescript](https://github.com/beezwax/bbox-documentation/wiki/bBox_Applescript)
-* [bBox Bash](https://github.com/beezwax/bbox-documentation/wiki/bBox_Bash)
-* [bBox Curl (version 0.98+)](https://github.com/beezwax/bbox-documentation/wiki/bBox_Curl)
-* bBox DuckDB Run
-* bBox Perform Script
-* bBox Execute SQL
-* bBox File Read
-* bBox File Status
-* bBox File Symlink
-* bBox File Write
-* bBox Get Character Style
-* [bBox GraphicsMagick (version 0.98+)](https://github.com/beezwax/bbox-documentation/wiki/bBox_GraphicsMagick)
-* bBox Grep
-* bBox File Symlink
-* bBox File Write
-* [bBox JavaScript](https://github.com/beezwax/bbox-documentation/wiki/bBox_JavaScript)
-* bBox JQ
-* bBox Mac Notification
-* bBox Pasteboard Flavors
-* bBox Pasteboard Get
-* bBox Pasteboard Set
-* bBox Perform Keystroke
-* bBox Perform Script
-* bBox Python3 Run
-* bBox Schema Notifications
-* bBox Sips
-* bBox Select Menu Item
-* bBox Syslog
-* bBox Syslog Close
-* bBox Syslog Open
-* bBox Text Window Action
-* bBox Text Window Open
-* bBox Version
-* bBox WebView Evaluate JS
-* bBox WebView Load HTML
-* bBox Zsh
-
-***
-
 ## Function List
 
 [bBox_Applescript (mode; script {; handler; param1; param2} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_Applescript)
@@ -178,6 +133,51 @@ For much of this documentation, information on functions and script steps will b
 [bBox_XPathInitializeFromText( mode; text {; options; namespaceValues} )](https://www.beezwax.net/bbox-xpathinitializefromtext)
 
 [bBox_Zsh( mode; text {; …} )](https://www.beezwax.net/bbox-zsh)
+
+***
+
+## Script Step List
+
+These work much like their function based counterparts, and often call the exact same code internally. However, some simplification may be required for them to work as script steps, so for more complex scenarios also check for an equivalent function.
+
+For much of this documentation, information on functions and script steps will be interchangeable.
+
+* [bBox Applescript](https://github.com/beezwax/bbox-documentation/wiki/bBox_Applescript)
+* [bBox Bash](https://github.com/beezwax/bbox-documentation/wiki/bBox_Bash)
+* [bBox Curl (version 0.98+)](https://github.com/beezwax/bbox-documentation/wiki/bBox_Curl)
+* bBox DuckDB Run
+* bBox Perform Script
+* bBox Execute SQL
+* bBox File Read
+* bBox File Status
+* bBox File Symlink
+* bBox File Write
+* bBox Get Character Style
+* [bBox GraphicsMagick (version 0.98+)](https://github.com/beezwax/bbox-documentation/wiki/bBox_GraphicsMagick)
+* bBox Grep
+* bBox File Symlink
+* bBox File Write
+* [bBox JavaScript](https://github.com/beezwax/bbox-documentation/wiki/bBox_JavaScript)
+* bBox JQ
+* bBox Mac Notification
+* bBox Pasteboard Flavors
+* bBox Pasteboard Get
+* bBox Pasteboard Set
+* bBox Perform Keystroke
+* bBox Perform Script
+* bBox Python3 Run
+* bBox Schema Notifications
+* bBox Sips
+* bBox Select Menu Item
+* bBox Syslog
+* bBox Syslog Close
+* bBox Syslog Open
+* bBox Text Window Action
+* bBox Text Window Open
+* bBox Version
+* bBox WebView Evaluate JS
+* bBox WebView Load HTML
+* bBox Zsh
 
 ***
 
