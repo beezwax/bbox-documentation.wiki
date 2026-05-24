@@ -66,7 +66,7 @@ When using the `bBox_JavaScript`, `bBox_PythonExecute`, or `bBoxPythoneEval` fun
 
 ***
 
-## [Sessions and Thread Saftey](https://github.com/beezwax/bbox-documentation/wiki/Sessions-&-Thread-Safety)
+## [Sessions and Thread Safety](https://github.com/beezwax/bbox-documentation/wiki/Sessions-&-Thread-Safety)
 
 Some functionality require a persistent state or context, or have limitations on when they are called. 
 
