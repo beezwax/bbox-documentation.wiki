@@ -16,10 +16,10 @@ The plug-in is free, and no information is required, but leaving some contact in
 
 ## Minimum Requirements
 
-* macOS 13.0 – 26.2
-* Ubuntu Linux 20, 22, or 24
-* FileMaker Client versions 21 – 22.x
-* FileMaker Server versions 21 – 22.x (including PSoS, script schedules, CWP, WebDirect)
+* macOS 13.0 – 26.5
+* Ubuntu Linux 22, or 24
+* FileMaker Client versions 21 – 26.x
+* FileMaker Server versions 21 – 26.x (including PSoS, script schedules, CWP, WebDirect)
 
 bBox should work with older versions of FileMaker or older OS versions, but this is no longer tested.
 
