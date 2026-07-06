@@ -153,12 +153,12 @@ For much of this documentation, information on functions and script steps will b
 * bBox File Symlink
 * bBox File Write
 * bBox Get Character Style
-* [bBox GraphicsMagick (version 0.98+)](https://github.com/beezwax/bbox-documentation/wiki/bBox_GraphicsMagick)
-* bBox Grep
+* [bBox GraphicsMagick](https://github.com/beezwax/bbox-documentation/wiki/bBox_GraphicsMagick)
+* [bBox Grep](https://github.com/beezwax/bbox-documentation/wiki/bBox_Grep)
 * bBox File Symlink
 * bBox File Write
 * [bBox JavaScript](https://github.com/beezwax/bbox-documentation/wiki/bBox_JavaScript)
-* bBox JQ
+* [bBox JQ](https://github.com/beezwax/bbox-documentation/wiki/bBox_JQ)
 * bBox Mac Notification
 * bBox Pasteboard Flavors
 * bBox Pasteboard Get
