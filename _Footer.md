@@ -1,1 +1,1 @@
-© 2025 [Beezwax Datatools, Inc.](https://www.beezwax.net/) All rights reserved.
+© 2026 [Beezwax Datatools, Inc.](https://www.beezwax.net/) All rights reserved.
