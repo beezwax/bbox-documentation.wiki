@@ -22,7 +22,7 @@ Script Step:
 
 ***
 
-First appeared in: 
+First appeared in: version 0.95
 
 Examples in demo file: 
 
