@@ -1,7 +1,7 @@
 **`bBox_SplitText( text; position; length; skipRepeats; seperator1; seperator2; delimiter )`**
 ```
 Parameters:
-   text: source texttext: sent to NodeJS' stdin
+   text: source text to split
    position: index into source text to start scan
    length: index of last character to scan
    skipRepeats: true if no seperator should be added if there are adjoining seperators
