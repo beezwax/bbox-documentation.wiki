@@ -181,6 +181,12 @@ For much of this documentation, information on functions and script steps will b
 
 ***
 
+## [DuckDB Native Functions](https://github.com/beezwax/bbox-documentation/wiki/DuckDB-Native-Functions)
+
+Extensions added to DuckDB to make queries to FileMaker.
+
+***
+
 ## [JavaScript Native Functions](https://github.com/beezwax/bbox-documentation/wiki/JavaScript-Native-Functions)
 
 Functions provided by the `fm` class to call FileMaker from JavaScript.
