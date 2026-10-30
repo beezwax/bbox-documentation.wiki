@@ -36,7 +36,7 @@
 
 [bBox_GetCharacterStyle ( text; position )](https://github.com/beezwax/bbox-documentation/wiki/bbox-getcharacterstyle)
 
-[bBox_GraphicsMagick( mode; param1; param2 {; param3; …} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_GraphicsMagick)
+[bBox_GraphicsMagick ( mode; param1; param2 {; param3; …} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_GraphicsMagick)
 
 [bBox_Grep ( mode; text; param1 {; param2; param3}; )](https://github.com/beezwax/bbox-documentation/wiki/bbox-grep)
 
@@ -50,7 +50,13 @@
 
 [bBox_MacCalendar( operation {; parameter1; parameter2} )](https://www.beezwax.net/bbox-maccalendar)
 
-[bBox_MimeTypeForPath( path )](https://github.com/beezwax/bbox-documentation/wiki/bBox_MimeTypeForPath)
+[bBox_MacNotification ( queue; delay; titleList; {; buttonList; scriptSpecifier} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_MacNotification)
+
+[MacNotificationsGetSettings](https://github.com/beezwax/bbox-documentation/wiki/MacNotificationsGetSettings)
+
+[bBox_MimeTypeForPath ( path )](https://github.com/beezwax/bbox-documentation/wiki/bBox_MimeTypeForPath)
+
+[bBox_ParsePositionList ( reference )](https://github.com/beezwax/bbox-documentation/wiki/bBox_ParsePositionList)
 
 [bBox_PasteboardFlavors ( {item} )](https://www.beezwax.net/bbox-pasteboardflavors)
 
@@ -74,9 +80,9 @@
 
 [bBox_PythonSetVar ( name; value {; type} )](https://beezwax.net/bbox_pythonsetvar)
 
-[bBox_ReferenceInfo( reference )](https://github.com/beezwax/bbox-documentation/wiki/bbox_referenceinfo)
+[bBox_ReferenceInfo ( reference )](https://github.com/beezwax/bbox-documentation/wiki/bbox_referenceinfo)
 
-[bBox_Ruby( mode; text; param1 {; param2; …; param5} )](https://github.com/beezwax/bbox-documentation/wiki/bbox_ruby)
+[bBox_Ruby ( mode; text; param1 {; param2; …; param5} )](https://github.com/beezwax/bbox-documentation/wiki/bbox_ruby)
 
 [bBox Schema Notifications [ type; pathOrURL; Script Name; Credentials ]](https://github.com/beezwax/bbox-documentation/wiki/bBox-Schema-Notifications)
 
@@ -84,7 +90,7 @@
 
 [bBox_SessionInfo](https://www.beezwax.net/bbox-sessioninfo)
 
-[bBox_SetEnvironmentVariable( name; value )](https://www.beezwax.net/bbox-setenvironmentvariable)
+[bBox_SetEnvironmentVariable ( name; value )](https://www.beezwax.net/bbox-setenvironmentvariable)
 
 [bBox_Shell (mode; script)](https://www.beezwax.net/bbox-shell)
 
@@ -92,15 +98,7 @@
 
 [bBox_Sort (mode; input, param1 {; param2; param3} )](https://www.beezwax.net/bbox-sort)
 
-[bBox_SplitText( text; position; length; skipRepeats; seperator1; seperator2; delimitor )](https://www.beezwax.net/bbox-splittext) 
-
-[bBox_SQLiteClose ( reference )](https://www.beezwax.net/bbox-sqliteclose)
-
-[bBox_SQLiteExec ( reference; statement; {parameters…} )](https://www.beezwax.net/bbox-sqliteexec)
-
-[bBox_SQLiteOpen ( path; {; options} )](https://www.beezwax.net/bbox-sqliteopen) 
-
-[bBox_SQLiteOptions ( reference; columnSeparator; rowSeparator )](https://www.beezwax.net/bbox-sqliteoptions)
+[bBox_SplitText ( text; position; length; skipRepeats; seperator1; seperator2; delimitor )](https://www.beezwax.net/bbox-splittext) 
 
 [bBox_StackBacktrace](https://www.beezwax.net/bbox-stackbacktrace)
 
@@ -114,23 +112,23 @@
 
 [bBox_Version ( { versionFormat } )](https://github.com/beezwax/bbox-documentation/wiki/bbox_version)
 
-[bBox_WebViewEstimatedProgress( window; webviewer )](https://www.beezwax.net/bbox-webviewestimatedprogress)
+[bBox_WebViewEstimatedProgress ( window; webviewer )](https://www.beezwax.net/bbox-webviewestimatedprogress)
 
-[bBox_WebViewEvaluateJavaScript( window; webviewer; script {; handlerFileName; handlerScriptName} )](https://www.beezwax.net/bbox-webviewevaluatejavascript)
+[bBox_WebViewEvaluateJavaScript ( window; webviewer; script {; handlerFileName; handlerScriptName} )](https://www.beezwax.net/bbox-webviewevaluatejavascript)
 
-[bBox_WebViewIsLoading( window; webviewer )](https://www.beezwax.net/bbox-webviewisloading)
+[bBox_WebViewIsLoading ( window; webviewer )](https://www.beezwax.net/bbox-webviewisloading)
 
-[bBox_WebViewLoadFile( window; webviewer; path )](https://www.beezwax.net/bbox-webviewloadfile)
+[bBox_WebViewLoadFile ( window; webviewer; path )](https://www.beezwax.net/bbox-webviewloadfile)
 
-[bBox_WebViewLoadHTML( window; webviewer; HTML {; baseurl} )](https://www.beezwax.net/bbox-webviewloadhtml)
+[bBox_WebViewLoadHTML ( window; webviewer; HTML {; baseurl} )](https://www.beezwax.net/bbox-webviewloadhtml)
 
-[bBox_WebViewTitle( window; webviewer )](https://www.beezwax.net/bbox-webviewtitle)
+[bBox_WebViewTitle ( window; webviewer )](https://www.beezwax.net/bbox-webviewtitle)
 
-[bBox_XPathEvaluate( expression {; delimiter} )](https://www.beezwax.net/bbox-xpathevaluate)
+[bBox_XPathEvaluate ( expression {; delimiter} )](https://www.beezwax.net/bbox-xpathevaluate)
 
 [bBox_XPathFinalize](https://www.beezwax.net/bbox-xpathfinalize)
 
-[bBox_XPathInitializeFromText( mode; text {; options; namespaceValues} )](https://www.beezwax.net/bbox-xpathinitializefromtext)
+[bBox_XPathInitializeFromText ( mode; text {; options; namespaceValues} )](https://www.beezwax.net/bbox-xpathinitializefromtext)
 
 [bBox_Zsh( mode; text {; …} )](https://www.beezwax.net/bbox-zsh)
 
