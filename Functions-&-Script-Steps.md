@@ -40,6 +40,8 @@
 
 [bBox_Grep ( mode; text; param1 {; param2; param3}; )](https://github.com/beezwax/bbox-documentation/wiki/bbox-grep)
 
+[bBox_HTTP_POST ( base; path; credentials; data )](https://github.com/beezwax/bbox-documentation/wiki/bBox_HTTP_POST)
+
 [bBox_JavaScript ( expression {; delimiter; …}; )](https://github.com/beezwax/bbox-documentation/wiki/bBox_JavaScript) 
 
 [bBox_JavaScriptNode ( mode; text; script {; param1; …}; )](https://github.com/beezwax/bbox-documentation/wiki/bBox_JavaScriptNode) 
