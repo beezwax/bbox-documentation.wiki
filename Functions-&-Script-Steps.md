@@ -52,7 +52,7 @@
 
 [bBox_MacNotification ( queue; delay; titleList; {; buttonList; scriptSpecifier} )](https://github.com/beezwax/bbox-documentation/wiki/bBox_MacNotification)
 
-[MacNotificationsGetSettings](https://github.com/beezwax/bbox-documentation/wiki/MacNotificationsGetSettings)
+[bBox_MacNotificationsGetSettings](https://github.com/beezwax/bbox-documentation/wiki/MacNotificationsGetSettings)
 
 [bBox_MimeTypeForPath ( path )](https://github.com/beezwax/bbox-documentation/wiki/bBox_MimeTypeForPath)
 
