@@ -30,4 +30,11 @@ The `fm.evaluate` function may seem to be mainly about pulling data out of FileM
 
 ## DuckDB
 
-DuckDB can also do this using a DuckDB extension that gets injected into the environment. 
+DuckDB also has extensions that allow DuckDB statements to reference FileMaker values.
+
+In this example, the `fmtable` extension is being used to create a new DuckDB table named 'example' using the data from the FileMaker table 'Example':
+```
+CREATE TABLE example AS
+SELECT c0 AS name, c1 AS category, c2 AS notes
+FROM fmtable('SELECT name, category, notes FROM Example');
+```
