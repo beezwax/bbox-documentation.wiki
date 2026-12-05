@@ -1,9 +1,6 @@
-bBox_MacNotification( queue; delay; titleList; {; buttonList; scriptSpecifier} )
+**`bBox_MacNotification( queue; delay; titleList; {; buttonList; scriptSpecifier} )`**
 
-
-
-script step: none
-
+```
 parameters:
  queue:
  delay:
@@ -17,9 +14,16 @@ result:
 error:
  none
 
-––––––––––
+script step: none
+```
+***
+
+First appeared in: 1.05
+
+Examples in demo file: 1
+
+Compatibility:   Client, macOS
+
+***
 
 Display a native macOS notification.
-
-––––––––––
-
