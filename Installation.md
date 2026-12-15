@@ -1,8 +1,8 @@
 The bBox plug-in requires a recent version of macOS or Ubuntu Server. There is no Windows version at this time.
 
-Basic plug-in compatibility checked back to FileMaker 21.0, but older versions of FileMaker may still work.
+Basic plug-in compatibility checked back to FileMaker 22.0, but older versions of FileMaker may still work.
 
-The bBox Plug-in Demo file requires at least FileMaker Pro or Server 20.0. 
+The bBox Plug-in Demo file requires at least FileMaker Pro or Server 21.0. 
 
 
 ## Downloading
@@ -16,7 +16,7 @@ The plug-in is free, and no information is required, but leaving some contact in
 
 ## Minimum Requirements
 
-* macOS 13.0 – 26.5
+* macOS 12.0 – 26.x
 * Ubuntu Linux 22, or 24
 * FileMaker Client versions 21 – 26.x
 * FileMaker Server versions 21 – 26.x (including PSoS, script schedules, CWP, WebDirect)
@@ -113,11 +113,9 @@ sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.0-18 libobjc4
 
    `sudo chown fmserver:fmsadmin /opt/FileMaker/FileMaker\ Server/Database\ Server/Extensions/bBox.fmx
 
-**Python 3.11 is not normally available for Ubuntu 24, so we must add an additional repo. Also install JavaScriptCore and libobj dependencies.**
+Install needed dependencies:
 ```
-sudo apt-get -y install software-properties-common -y
-sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt-get -y install libpython3.11 libjavascriptcoregtk-4.1-0 libobjc4
+sudo apt-get -y install libpython3.12 libjavascriptcoregtk-4.1-0
 ```
 Then ensure FMS has file access:
 
