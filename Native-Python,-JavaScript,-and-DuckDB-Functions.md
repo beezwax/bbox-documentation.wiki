@@ -30,9 +30,18 @@ The `fm.evaluate` function may seem to be mainly about pulling data out of FileM
 
 ## DuckDB
 
-DuckDB also has extensions that allow DuckDB statements to reference FileMaker values.
+The bBox implementation of DuckDB also has two extensions that allow DuckDB statements to reference or set FileMaker values.
 
-In this example, the `fmtable` extension is being used to create a new DuckDB table named 'example' using the data from the FileMaker table 'Example':
+## `fmevaluate (<filemaker-expression>)`
+
+This extension functions as a simple scalar function used to evaluate a FileMaker expression (calculation) using the current FileMaker context. Both the input and the result of the calculation use varchar data.
+
+## `fmtable (<SQL-statement>)`
+
+This extension executes the FileMaker SQL (sometimes called "FQL") and returns the result as a DuckDB table.
+You can then query that result as part of the DuckDB statement, or create a new DuckDB table using the result.
+
+As an example, here we'll gather some field data from the EXAMPLE table in FileMaker and use it to populate an Example table in DuckDB:
 ```
 CREATE TABLE example AS
 SELECT c0 AS name, c1 AS category, c2 AS notes
