@@ -8,7 +8,7 @@ For instance, if you were doing a bBox_Zash call, and you didn't want bBox to ad
 
 Below is a list of all available mode flags, but check the information for the specific function or script step before using any of these options. Typically however invalid options will be ignored.
 ```
-mode flags
+  mode flags
    +1: skip conversion of carriage returns to line feeds on input
    +2: skip conversion of line feeds to carriage returns on output
    +4: run asynchronously (don't wait for output)
