@@ -38,3 +38,5 @@ You can use Bash’s -s option to help send parameters directly to commands you 
 Watch out for character encoding issues! By default, Bash will be using “c” for its character encoding, which only handles ASCII characters. This will cause problems with any high-bit or multibyte UTF-8 characters.
 
 This function supports [container field references](https://github.com/beezwax/bbox-documentation/wiki/Parameters). macOS now defaults to using Zsh, and its version of Bash is now quite a bit behind what is on Linux, so on macOS you may want to use `bBox_Zsh` instead. Zsh is also available on Ubuntu, but is not installed by default.
+
+While debugging, you may want to add 192 to your mode value (32 to combine stdout & stderr, and 128 to ignore error results). Otherwise you'll just get a function result of "?" instead of the shell's error message.
