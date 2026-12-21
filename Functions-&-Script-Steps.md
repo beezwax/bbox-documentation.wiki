@@ -132,7 +132,7 @@
 
 [bBox_XPathInitializeFromText ( mode; text {; options; namespaceValues} )](https://www.beezwax.net/bbox-xpathinitializefromtext)
 
-[bBox_Zsh( mode; text {; …} )](https://github.com/beezwax/bbox-documentation/wiki/Zsh)
+[bBox_Zsh( mode; text {; …} )](https://github.com/beezwax/bbox-documentation/wiki/bbox-zsh)
 
 ***
 
