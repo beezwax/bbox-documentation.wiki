@@ -7,7 +7,7 @@ For instance, if you were doing a bBox_Zash call, and you didn't want bBox to ad
 `bBox_Zsh (5, "/usr/local/mylongrunningscript.sh")`
 
 Below is a list of all available mode flags, but check the information for the specific function or script step before using any of these options. Typically however invalid options will be ignored.
-
+```
 mode flags
  +1: skip conversion of carriage returns to line feeds on input
  +2: skip conversion of line feeds to carriage returns on output
@@ -17,7 +17,7 @@ mode flags
  +32: combine stdout & stderr (to get error output that does not go to stdout)
  +64: unzip container references
  +128: ignore error results (usually used with +32)
-
+```
 Most functions will only support a subset of the available modes.
 
 Unzipping of parameter references only available since version 0.99.7.
