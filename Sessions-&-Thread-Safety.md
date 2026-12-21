@@ -29,3 +29,7 @@ Below is a list of some exceptions to be aware of:
 `bBox_DuckDB*`: DuckDB functions are session and thread-safe
 
 `bBox_XPath`: session safe
+
+## FMS Script Engine Considerations
+
+If using more than one script engine process there may be some additional considerations. For instance, is it possible that one script session may still have a file open for writing when a second script attempts to modify the file somehow?
